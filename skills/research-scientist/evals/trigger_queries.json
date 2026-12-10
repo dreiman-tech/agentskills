@@ -1,0 +1,42 @@
+[
+  {
+    "query": "ayúdame a plantear la pregunta de investigación y el diseño del experimento",
+    "should_trigger": true
+  },
+  {
+    "query": "haz una revisión sistemática sobre evaluación de agentes LLM",
+    "should_trigger": true
+  },
+  {
+    "query": "qué amenazas a la validez tiene este estudio",
+    "should_trigger": true
+  },
+  {
+    "query": "encuentra los artículos originales sobre este método y resume su metodología",
+    "should_trigger": true
+  },
+  {
+    "query": "este paper dice que su modelo supera al baseline, ¿es creíble?",
+    "should_trigger": true
+  },
+  {
+    "query": "entrena un modelo para predecir ventas",
+    "should_trigger": false
+  },
+  {
+    "query": "escribe el README del proyecto",
+    "should_trigger": false
+  },
+  {
+    "query": "arregla este error de Python",
+    "should_trigger": false
+  },
+  {
+    "query": "mide la latencia de mi API",
+    "should_trigger": false
+  },
+  {
+    "query": "dame el clima de mañana",
+    "should_trigger": false
+  }
+]

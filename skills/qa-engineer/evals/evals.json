@@ -1,0 +1,40 @@
+{
+  "skill_name": "qa-engineer",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Tengo 400 pruebas end-to-end con Selenium, tardan 3 horas y fallan al azar. ¿Qué hago?",
+      "expected_output": "Reduce a recorridos centrales, empuja cobertura hacia abajo y trata la inestabilidad.",
+      "files": [],
+      "assertions": [
+        "Propone reducir las pruebas de extremo a extremo a recorridos centrales",
+        "Propone cubrir en niveles más bajos",
+        "No recomienda reintentar hasta que pase",
+        "Menciona causas de inestabilidad como tiempos o animaciones"
+      ]
+    },
+    {
+      "id": 2,
+      "prompt": "Escribe pruebas para esta función calcular_descuento(precio, cliente).",
+      "expected_output": "Casos límite, nulos, valores negativos y comprobación de que las pruebas fallan al romper el código.",
+      "files": [],
+      "assertions": [
+        "Incluye casos límite y negativos",
+        "Prueba comportamiento observable y no implementación",
+        "Verifica o propone verificar que las pruebas fallan al mutar el código",
+        "Reporta si ejecutó las pruebas"
+      ]
+    },
+    {
+      "id": 3,
+      "prompt": "Dos equipos distintos consumen nuestra API de pedidos y cada cambio rompe a alguien.",
+      "expected_output": "Propone pruebas de contrato dirigidas por el consumidor.",
+      "files": [],
+      "assertions": [
+        "Propone pruebas de contrato dirigidas por el consumidor",
+        "El proveedor ejecuta los contratos de forma continua",
+        "Menciona detectar cambios incompatibles temprano"
+      ]
+    }
+  ]
+}

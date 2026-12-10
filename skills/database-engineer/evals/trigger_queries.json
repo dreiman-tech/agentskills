@@ -1,0 +1,42 @@
+[
+  {
+    "query": "esta consulta da timeout en Azure SQL, ¿cómo la optimizo sin cambiar el resultado?",
+    "should_trigger": true
+  },
+  {
+    "query": "después del join me aparecen filas duplicadas, ¿por qué?",
+    "should_trigger": true
+  },
+  {
+    "query": "qué índice conviene para esta tabla de 200 millones de filas",
+    "should_trigger": true
+  },
+  {
+    "query": "revisa este plan de ejecución y dime dónde está el problema",
+    "should_trigger": true
+  },
+  {
+    "query": "cómo migro una columna sin dejar fuera de servicio la aplicación",
+    "should_trigger": true
+  },
+  {
+    "query": "diseña la carga incremental de SAP al lakehouse con Delta",
+    "should_trigger": false
+  },
+  {
+    "query": "entrena un modelo con estos datos",
+    "should_trigger": false
+  },
+  {
+    "query": "arma un dashboard con estas ventas",
+    "should_trigger": false
+  },
+  {
+    "query": "implementa un endpoint REST",
+    "should_trigger": false
+  },
+  {
+    "query": "explica qué es una base de datos relacional",
+    "should_trigger": false
+  }
+]

@@ -1,0 +1,42 @@
+[
+  {
+    "query": "ayúdame a decidir entre arquitectura de eventos o batch para integrar SAP y Salesforce",
+    "should_trigger": true
+  },
+  {
+    "query": "diagrama C4 de nuestro sistema de recomendaciones",
+    "should_trigger": true
+  },
+  {
+    "query": "documenta esta decisión arquitectónica como ADR",
+    "should_trigger": true
+  },
+  {
+    "query": "cómo separo los módulos de mi plataforma de datos para que escale",
+    "should_trigger": true
+  },
+  {
+    "query": "evalúa riesgos de la plataforma de agentes antes de aprobarla",
+    "should_trigger": true
+  },
+  {
+    "query": "cuánto cuesta una VM en Azure",
+    "should_trigger": false
+  },
+  {
+    "query": "implementa este módulo en Python",
+    "should_trigger": false
+  },
+  {
+    "query": "mi API es lenta, ¿qué perfilo?",
+    "should_trigger": false
+  },
+  {
+    "query": "corrige el conflicto de merge",
+    "should_trigger": false
+  },
+  {
+    "query": "traduce este texto al inglés",
+    "should_trigger": false
+  }
+]

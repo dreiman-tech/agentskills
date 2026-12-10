@@ -1,0 +1,42 @@
+[
+  {
+    "query": "necesito una carga incremental de SAP a Delta Lake sin duplicar registros",
+    "should_trigger": true
+  },
+  {
+    "query": "cómo organizo bronze silver gold para datos de Salesforce",
+    "should_trigger": true
+  },
+  {
+    "query": "mi pipeline de Databricks reprocesa todo cada noche, quiero hacerlo incremental",
+    "should_trigger": true
+  },
+  {
+    "query": "cómo manejo datos que llegan tarde en mi tabla silver",
+    "should_trigger": true
+  },
+  {
+    "query": "diseña la reconciliación entre el origen y el lakehouse",
+    "should_trigger": true
+  },
+  {
+    "query": "esta consulta con 4 joins da timeout en Azure SQL, ayúdame a optimizarla",
+    "should_trigger": false
+  },
+  {
+    "query": "qué índice creo para esta tabla de pedidos",
+    "should_trigger": false
+  },
+  {
+    "query": "entrena un modelo para predecir churn",
+    "should_trigger": false
+  },
+  {
+    "query": "arma un dashboard de ventas",
+    "should_trigger": false
+  },
+  {
+    "query": "explica qué es un data lake",
+    "should_trigger": false
+  }
+]

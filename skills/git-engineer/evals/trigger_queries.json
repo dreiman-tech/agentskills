@@ -1,0 +1,42 @@
+[
+  {
+    "query": "tengo conflictos al hacer rebase contra main, ayúdame",
+    "should_trigger": true
+  },
+  {
+    "query": "cómo escribo los commits para generar versiones automáticamente",
+    "should_trigger": true
+  },
+  {
+    "query": "configura un workflow de GitHub Actions que corra mis tests",
+    "should_trigger": true
+  },
+  {
+    "query": "creé la rama equivocada y subí cambios, ¿cómo lo arreglo sin perder nada?",
+    "should_trigger": true
+  },
+  {
+    "query": "abre un PR con estos cambios",
+    "should_trigger": true
+  },
+  {
+    "query": "revisa la lógica de este diff y dime si hay bugs",
+    "should_trigger": false
+  },
+  {
+    "query": "escribe una función que ordene una lista",
+    "should_trigger": false
+  },
+  {
+    "query": "diseña la arquitectura de mi sistema de agentes",
+    "should_trigger": false
+  },
+  {
+    "query": "audita mi aplicación web contra OWASP",
+    "should_trigger": false
+  },
+  {
+    "query": "explica qué es la programación orientada a objetos",
+    "should_trigger": false
+  }
+]

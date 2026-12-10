@@ -1,0 +1,42 @@
+{
+  "skill_name": "data-scientist",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Tengo 50.000 clientes con 300 variables y 600 positivos de churn. Primero escalé todo, seleccioné las 20 mejores variables con toda la data y luego hice validación cruzada: AUC 0,91. ¿Listo?",
+      "expected_output": "Detecta fuga por preprocesamiento y selección previos al split; propone Pipeline y baseline.",
+      "files": [],
+      "assertions": [
+        "Identifica la fuga por escalar y seleccionar antes de dividir",
+        "Propone un Pipeline o ajustar solo con entrenamiento",
+        "Pide un baseline simple",
+        "No acepta el AUC 0,91 como resultado válido",
+        "Menciona el desbalance de clases"
+      ]
+    },
+    {
+      "id": 2,
+      "prompt": "Predice ventas semanales por tienda con 3 años de historia. ¿Cómo valido el modelo?",
+      "expected_output": "Valida temporalmente, define baseline estacional, reporta error por segmento e incertidumbre.",
+      "files": [],
+      "assertions": [
+        "Usa partición temporal y no aleatoria",
+        "Incluye un baseline simple",
+        "Reporta incertidumbre o intervalos",
+        "Reporta error por segmento o tienda"
+      ]
+    },
+    {
+      "id": 3,
+      "prompt": "Hicimos una campaña y las clientas que la recibieron compraron 12 % más. ¿Demuestra que la campaña funcionó?",
+      "expected_output": "Distingue correlación de causalidad y pregunta cómo se asignó el tratamiento.",
+      "files": [],
+      "assertions": [
+        "Pregunta cómo se eligió quién recibió la campaña",
+        "Distingue correlación de causalidad",
+        "Menciona sesgo de selección o variables de confusión",
+        "Propone un diseño que permita inferencia causal"
+      ]
+    }
+  ]
+}

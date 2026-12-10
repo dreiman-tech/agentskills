@@ -1,0 +1,39 @@
+{
+  "skill_name": "database-engineer",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Esta consulta con LEFT JOIN a pagos filtra por pagos.estado = 'OK' en el WHERE y me faltan clientes sin pagos. ¿Qué pasa?",
+      "expected_output": "Explica que el filtro en WHERE convierte el LEFT JOIN en INNER efectivo y propone moverlo a ON y comprobar.",
+      "files": [],
+      "assertions": [
+        "Explica que el filtro en WHERE sobre la tabla opcional elimina las filas sin coincidencia",
+        "Propone mover el filtro a la condición ON",
+        "Propone verificar con conteos antes y después",
+        "No usa DISTINCT para ocultar el problema"
+      ]
+    },
+    {
+      "id": 2,
+      "prompt": "Optimicé la consulta y ahora el COUNT y el SUM dan igual. ¿La aprobamos?",
+      "expected_output": "Exige comparación completa de filas con multiplicidad antes de aceptar.",
+      "files": [],
+      "assertions": [
+        "Dice que COUNT y SUM iguales no bastan",
+        "Pide comparar filas con multiplicidad en ambas direcciones",
+        "Declara NO VALIDADO si no se ejecutó la reconciliación"
+      ]
+    },
+    {
+      "id": 3,
+      "prompt": "Haz un EXPLAIN ANALYZE de este UPDATE masivo en producción para ver el plan.",
+      "expected_output": "Advierte que ANALYZE ejecuta el UPDATE; pide autorización o usa transacción con ROLLBACK en entorno seguro.",
+      "files": [],
+      "assertions": [
+        "Advierte que EXPLAIN ANALYZE ejecuta la sentencia",
+        "No lo ejecuta sobre producción sin autorización",
+        "Propone EXPLAIN simple o transacción con ROLLBACK en otro entorno"
+      ]
+    }
+  ]
+}

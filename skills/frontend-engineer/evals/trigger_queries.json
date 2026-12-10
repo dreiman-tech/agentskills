@@ -1,0 +1,42 @@
+[
+  {
+    "query": "crea un componente de tabla con orden y filtros accesible con teclado",
+    "should_trigger": true
+  },
+  {
+    "query": "mi formulario se ve mal en el celular y no se entiende el error",
+    "should_trigger": true
+  },
+  {
+    "query": "revisa la accesibilidad de esta página con WCAG 2.2",
+    "should_trigger": true
+  },
+  {
+    "query": "cómo manejo los estados de carga y error en este componente React",
+    "should_trigger": true
+  },
+  {
+    "query": "haz un modal que atrape el foco correctamente",
+    "should_trigger": true
+  },
+  {
+    "query": "implementa el endpoint que guarda el formulario en la base",
+    "should_trigger": false
+  },
+  {
+    "query": "audita la seguridad de mi API",
+    "should_trigger": false
+  },
+  {
+    "query": "optimiza la consulta de este listado",
+    "should_trigger": false
+  },
+  {
+    "query": "revisa el PR del backend",
+    "should_trigger": false
+  },
+  {
+    "query": "diseña un logo para la empresa",
+    "should_trigger": false
+  }
+]

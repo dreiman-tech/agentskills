@@ -1,0 +1,41 @@
+{
+  "skill_name": "data-engineer",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Mi MERGE a la tabla silver de clientes falla a veces con un error de múltiples coincidencias. ¿Qué hago?",
+      "expected_output": "Deduplica la fuente por clave con la última versión y registra descartes.",
+      "files": [],
+      "assertions": [
+        "Explica que varias filas de la fuente coinciden con una del destino",
+        "Propone deduplicar la fuente por clave antes del MERGE",
+        "Define criterio de desempate determinístico",
+        "Sugiere registrar o medir los registros descartados"
+      ]
+    },
+    {
+      "id": 2,
+      "prompt": "Diseña la carga diaria de pedidos desde un API que a veces reenvía pedidos corregidos hasta 10 días después.",
+      "expected_output": "Bronze append-only, silver con upsert idempotente, ventana de reprocesamiento y reconciliación.",
+      "files": [],
+      "assertions": [
+        "Separa bronze crudo de silver validado",
+        "Define clave de upsert e idempotencia",
+        "Define ventana de datos tardíos o reprocesamiento por partición",
+        "Incluye reconciliación contra la fuente"
+      ]
+    },
+    {
+      "id": 3,
+      "prompt": "Mi job de streaming usa foreachBatch con MERGE y tras un reinicio aparecieron duplicados.",
+      "expected_output": "Revisa idempotencia del lote reaplicado y no determinismo.",
+      "files": [],
+      "assertions": [
+        "Explica que el lote puede reaplicarse tras un reinicio",
+        "Pide que el merge sea idempotente",
+        "Menciona expresiones no determinísticas en la fuente",
+        "No afirma la causa sin ver el código o los logs"
+      ]
+    }
+  ]
+}

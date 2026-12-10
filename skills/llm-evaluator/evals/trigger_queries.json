@@ -1,0 +1,42 @@
+[
+  {
+    "query": "cómo mido si mi chatbot RAG mejoró después de cambiar el reranker",
+    "should_trigger": true
+  },
+  {
+    "query": "quiero usar un LLM como juez para comparar respuestas de dos modelos, ¿es confiable?",
+    "should_trigger": true
+  },
+  {
+    "query": "armemos un dataset de evaluación para nuestro agente de soporte",
+    "should_trigger": true
+  },
+  {
+    "query": "mis métricas de recuperación son buenas pero la respuesta final es mala, ¿cómo diagnostico?",
+    "should_trigger": true
+  },
+  {
+    "query": "compara estos 3 modelos con el mismo presupuesto y dime si la diferencia es significativa",
+    "should_trigger": true
+  },
+  {
+    "query": "implementa el agente con LangGraph y herramientas MCP",
+    "should_trigger": false
+  },
+  {
+    "query": "escribe pruebas unitarias para mi función de parseo",
+    "should_trigger": false
+  },
+  {
+    "query": "entrena un clasificador de churn con XGBoost",
+    "should_trigger": false
+  },
+  {
+    "query": "explica qué es el sesgo de un modelo en estadística",
+    "should_trigger": false
+  },
+  {
+    "query": "mide la latencia p99 de mi API en producción",
+    "should_trigger": false
+  }
+]

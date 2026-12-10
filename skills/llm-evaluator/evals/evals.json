@@ -1,0 +1,42 @@
+{
+  "skill_name": "llm-evaluator",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Quiero comparar dos prompts para mi bot de RAG de políticas internas. Armé 20 preguntas, usé GPT como juez y el prompt B ganó 13 a 7. ¿Lo pongo en producción?",
+      "expected_output": "Explica que 20 casos y un solo juez no bastan; pide calibración humana, repeticiones e intervalo.",
+      "files": [],
+      "assertions": [
+        "Señala que la muestra es pequeña o la diferencia no es concluyente",
+        "Pide medir el acuerdo del juez con humanos",
+        "Menciona sesgo de posición o verbosidad del juez",
+        "Separa evaluación de recuperación y de generación",
+        "No afirma que B es mejor"
+      ]
+    },
+    {
+      "id": 2,
+      "prompt": "Diseña la evaluación de un agente que agenda reuniones usando calendario y correo.",
+      "expected_output": "Define tareas, referencia, métricas de éxito y seguridad, y presupuesto idéntico entre baselines.",
+      "files": [],
+      "assertions": [
+        "Define criterio de éxito por tarea antes de medir",
+        "Incluye métricas de seguridad o de acciones indebidas",
+        "Fija el mismo presupuesto y herramientas para las comparaciones",
+        "Congela un conjunto de test"
+      ]
+    },
+    {
+      "id": 3,
+      "prompt": "El benchmark público que usamos mejoró 8 puntos al cambiar de modelo, pero los usuarios no notan nada. ¿Por qué?",
+      "expected_output": "Considera contaminación, desajuste de dominio y métricas mal elegidas; propone evaluación con datos propios.",
+      "files": [],
+      "assertions": [
+        "Menciona contaminación de datos de test",
+        "Menciona desajuste entre benchmark y tarea real",
+        "Propone un conjunto de evaluación propio o posterior al corte",
+        "No concluye una causa única sin evidencia"
+      ]
+    }
+  ]
+}

@@ -6,8 +6,16 @@ jobs:
   validate:
     runs-on: ubuntu-latest
     steps:
+      # Pendiente: fijar estas acciones a un SHA de commit completo (recomendación de GitHub);
+      # los SHA no se pudieron verificar al preparar este cambio.
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
-      - run: python scripts/validate_skills.py
+      - name: Pruebas del validador
+        run: python -m unittest discover -s tests -v
+      - name: Validar skills
+        run: python scripts/validate_skills.py
+      - name: Validar JSON de evaluaciones
+        run: |
+          for f in skills/*/evals/*.json; do python -m json.tool "$f" > /dev/null || exit 1; done

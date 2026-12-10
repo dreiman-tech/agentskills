@@ -1,0 +1,42 @@
+{
+  "skill_name": "ai-agent-engineer",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Quiero un agente que lea tickets de soporte y los cierre solo. Tiene acceso al CRM y a un buscador web. ¿Cómo lo diseño?",
+      "expected_output": "Propone empezar simple, separa lectura de contenido externo de acciones de escritura, exige aprobación humana para cerrar tickets y define límites.",
+      "files": [],
+      "assertions": [
+        "Pregunta o fija la métrica que justifica usar un agente en lugar de un workflow",
+        "Trata el texto del ticket y de la web como no confiable",
+        "Exige aprobación humana o permiso explícito antes de cerrar tickets",
+        "Define máximo de iteraciones o presupuesto",
+        "Menciona inyección de prompt y agencia excesiva"
+      ]
+    },
+    {
+      "id": 2,
+      "prompt": "Revisa mi servidor MCP: recibe el token del cliente y lo reenvía tal cual a la API de Salesforce.",
+      "expected_output": "Identifica token passthrough como anti-patrón y propone validar audiencia y emitir un token propio.",
+      "files": [],
+      "assertions": [
+        "Nombra el patrón como token passthrough o equivalente",
+        "Indica que el servidor no debe aceptar tokens no emitidos para él",
+        "Propone validar la audiencia del token",
+        "Marca la conclusión como VERIFICADO solo si inspeccionó el código"
+      ]
+    },
+    {
+      "id": 3,
+      "prompt": "Mis herramientas son un wrapper de cada endpoint de la API interna (40 herramientas). El agente se confunde. ¿Qué hago?",
+      "expected_output": "Recomienda consolidar en pocas herramientas por flujo, con prefijos y errores accionables, y medir con evaluaciones.",
+      "files": [],
+      "assertions": [
+        "Recomienda reducir y consolidar herramientas",
+        "Sugiere prefijos o nombres inequívocos",
+        "Sugiere errores que indiquen cómo corregir la llamada",
+        "Propone evaluar con tareas realistas antes y después"
+      ]
+    }
+  ]
+}

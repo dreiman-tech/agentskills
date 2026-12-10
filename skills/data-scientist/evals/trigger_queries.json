@@ -1,0 +1,42 @@
+[
+  {
+    "query": "entrené un random forest y el AUC me da 0.97, sospecho que algo está mal",
+    "should_trigger": true
+  },
+  {
+    "query": "cómo valido un modelo de forecasting de demanda mensual",
+    "should_trigger": true
+  },
+  {
+    "query": "necesito diseñar un test A/B para el nuevo checkout, ¿tamaño de muestra?",
+    "should_trigger": true
+  },
+  {
+    "query": "compara regresión logística contra gradient boosting para scoring crediticio con intervalos",
+    "should_trigger": true
+  },
+  {
+    "query": "tengo datos desbalanceados 1:200, ¿qué métrica y qué split uso?",
+    "should_trigger": true
+  },
+  {
+    "query": "evalúa si mi RAG recupera bien los documentos",
+    "should_trigger": false
+  },
+  {
+    "query": "diseña el pipeline incremental con Delta Lake para cargar las ventas",
+    "should_trigger": false
+  },
+  {
+    "query": "optimiza esta consulta que une 5 tablas en SQL Server",
+    "should_trigger": false
+  },
+  {
+    "query": "haz un gráfico de barras con estos números ya agregados",
+    "should_trigger": false
+  },
+  {
+    "query": "explícame qué es la regresión lineal",
+    "should_trigger": false
+  }
+]

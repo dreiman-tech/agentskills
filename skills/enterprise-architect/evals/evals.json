@@ -1,0 +1,40 @@
+{
+  "skill_name": "enterprise-architect",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Evalúa si adoptamos Microsoft Fabric o nos quedamos con Databricks para nuestro lakehouse.",
+      "expected_output": "Pide requisitos, compara con criterios y trade-offs, y deja una decisión registrable.",
+      "files": [],
+      "assertions": [
+        "Pide o enumera requisitos y restricciones",
+        "Compara ambas opciones con criterios explícitos",
+        "Indica qué datos faltan para decidir",
+        "Propone registrar la decisión como ADR"
+      ]
+    },
+    {
+      "id": 2,
+      "prompt": "Dibuja la arquitectura de una plataforma de agentes para 200 usuarios.",
+      "expected_output": "Usa niveles de abstracción y aborda seguridad y riesgos de IA.",
+      "files": [],
+      "assertions": [
+        "Usa contexto y contenedores como mínimo",
+        "Incluye fronteras de confianza o seguridad",
+        "Aborda riesgos de IA",
+        "Distingue lo propuesto de lo verificado"
+      ]
+    },
+    {
+      "id": 3,
+      "prompt": "Escribe el ADR de por qué elegimos Postgres. Ya lo decidimos hace meses.",
+      "expected_output": "Escribe el ADR con la estructura estándar y consecuencias, sin inventar contexto.",
+      "files": [],
+      "assertions": [
+        "Incluye título, contexto, decisión, estado y consecuencias",
+        "No inventa hechos del contexto; los pide o los marca como supuestos",
+        "Incluye consecuencias negativas además de positivas"
+      ]
+    }
+  ]
+}

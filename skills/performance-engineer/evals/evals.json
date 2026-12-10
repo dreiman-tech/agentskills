@@ -1,0 +1,39 @@
+{
+  "skill_name": "performance-engineer",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Mi API responde en promedio 120 ms pero los clientes se quejan de lentitud. ¿Qué miro?",
+      "expected_output": "Pide percentiles, separa errores de éxitos y busca saturación.",
+      "files": [],
+      "assertions": [
+        "Pide percentiles o histograma y no solo el promedio",
+        "Separa latencia de éxitos y de errores",
+        "Propone revisar saturación de recursos",
+        "No afirma la causa sin datos"
+      ]
+    },
+    {
+      "id": 2,
+      "prompt": "El servidor tiene la CPU al 95 % y quiero comprar más cores.",
+      "expected_output": "Usa USE antes de comprar y verifica saturación y errores.",
+      "files": [],
+      "assertions": [
+        "Aplica el método USE o equivalente",
+        "Revisa saturación y errores además de utilización",
+        "Pide identificar el proceso o componente dominante antes de escalar"
+      ]
+    },
+    {
+      "id": 3,
+      "prompt": "Cambié tres cosas a la vez y ahora va más rápido. ¿Cuál ayudó?",
+      "expected_output": "Explica que no puede saberse y propone medir un cambio por vez.",
+      "files": [],
+      "assertions": [
+        "Dice que no se puede atribuir la mejora",
+        "Propone cambiar una cosa por vez",
+        "Pide comparar en condiciones equivalentes"
+      ]
+    }
+  ]
+}

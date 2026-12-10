@@ -1,0 +1,42 @@
+[
+  {
+    "query": "audita la seguridad de mi API FastAPI antes del lanzamiento",
+    "should_trigger": true
+  },
+  {
+    "query": "modelo de amenazas para un agente que ejecuta SQL contra producción",
+    "should_trigger": true
+  },
+  {
+    "query": "encontré una API key en el repositorio, ¿qué hago y qué más debo revisar?",
+    "should_trigger": true
+  },
+  {
+    "query": "revisa si mi login tiene problemas de gestión de sesión",
+    "should_trigger": true
+  },
+  {
+    "query": "qué controles OWASP debo cubrir en mi app web antes de pasar a producción",
+    "should_trigger": true
+  },
+  {
+    "query": "revisa este PR por legibilidad y nombres de variables",
+    "should_trigger": false
+  },
+  {
+    "query": "implementa el login con OAuth en mi app",
+    "should_trigger": false
+  },
+  {
+    "query": "escribe pruebas para el endpoint de pagos",
+    "should_trigger": false
+  },
+  {
+    "query": "explica qué es una inyección SQL a un estudiante",
+    "should_trigger": false
+  },
+  {
+    "query": "optimiza el rendimiento de mi API",
+    "should_trigger": false
+  }
+]
