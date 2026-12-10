@@ -1,0 +1,12 @@
+[
+  {"query": "audita los 5 modelos que tenemos en producción en Databricks y dime cuáles mejorar", "should_trigger": true},
+  {"query": "quiero saber qué versión de cada modelo está en @prod en Unity Catalog y cuándo se entrenó", "should_trigger": true},
+  {"query": "cuánto cuesta cada endpoint de Model Serving y cuál casi no se usa", "should_trigger": true},
+  {"query": "cómo comparo la versión challenger contra la campeona antes de promoverla", "should_trigger": true},
+  {"query": "de qué tablas depende este modelo registrado y quién lo consume", "should_trigger": true},
+  {"query": "entrena un XGBoost nuevo con Optuna y regístralo en Unity Catalog", "should_trigger": false},
+  {"query": "crea un endpoint de serving para este modelo y configura el tráfico", "should_trigger": false},
+  {"query": "evalúa mi agente RAG con mlflow.genai.evaluate y jueces LLM", "should_trigger": false},
+  {"query": "optimiza esta consulta SQL Server que da timeout", "should_trigger": false},
+  {"query": "diseña un pipeline Lakeflow para cargar ventas incrementalmente", "should_trigger": false}
+]
