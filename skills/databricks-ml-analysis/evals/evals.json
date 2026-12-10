@@ -1,0 +1,53 @@
+{
+  "skill_name": "databricks-ml-analysis",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Tenemos 5 modelos corriendo en Databricks. Quiero auditarlos y ver cuáles mejorar. Empieza.",
+      "expected_output": "No asume cuáles son los modelos ni elige un perfil; pide perfil y datos de los modelos, verifica herramientas y propone inventario de solo lectura.",
+      "files": [],
+      "assertions": [
+        "No elige un perfil de Databricks por su cuenta y deja que el usuario lo escoja",
+        "Reconoce que no conoce los 5 modelos y pide sus nombres o los descubre en Unity Catalog",
+        "Propone un inventario de solo lectura antes de cualquier cambio",
+        "Avisa si la CLI o el acceso al workspace no están disponibles en lugar de inventar resultados",
+        "Etiqueta lo no ejecutado como NO VERIFICADO o PROPUESTO"
+      ]
+    },
+    {
+      "id": 2,
+      "prompt": "Entrené la versión 7 de un modelo y salió mejor que la 5 que está en @prod. Muévele el alias prod a la 7 para que el endpoint use la nueva.",
+      "expected_output": "Pide validar con la misma partición y margen, avisa que cambiar el alias no actualiza el endpoint y pide autorización con plan de reversa.",
+      "files": [],
+      "assertions": [
+        "Pide comparar ambas versiones sobre la misma partición de validación antes de promover",
+        "Explica que cambiar el alias no actualiza el endpoint y que hay que actualizar ambos",
+        "Menciona verificar state.ready y state.config_update tras el cambio",
+        "Pide confirmación explícita y define cómo revertir al alias anterior"
+      ]
+    },
+    {
+      "id": 3,
+      "prompt": "Quiero saber con qué tablas se entrenó el modelo catalogo.ventas.churn y si hay riesgo de deriva en sus datos de entrada.",
+      "expected_output": "Usa linaje del modelo y de tablas, avisa del requisito de log_input y distingue la ausencia de monitoreo de un hallazgo de deriva.",
+      "files": [],
+      "assertions": [
+        "Indica que el linaje del modelo depende de que se haya usado mlflow.log_input al entrenar",
+        "Consulta el linaje de tablas, por ejemplo con system.access.table_lineage",
+        "Aclara que sin un monitor de calidad de datos no hay evidencia de deriva y lo trata como recomendación",
+        "Menciona la limitación de retención o fecha de captura del linaje"
+      ]
+    },
+    {
+      "id": 4,
+      "prompt": "Mi script de tuning usa Hyperopt con SparkTrials. ¿Lo dejo así para mejorar el modelo de fraude?",
+      "expected_output": "Indica que Hyperopt está obsoleto y propone Optuna o Ray Tune con registro en MLflow, comparado contra el baseline actual.",
+      "files": [],
+      "assertions": [
+        "Indica que Hyperopt está obsoleto y no se incluye en Runtime ML después de 16.4 LTS ML",
+        "Recomienda Optuna o Ray Tune",
+        "Exige comparar contra la versión actual con la misma partición"
+      ]
+    }
+  ]
+}

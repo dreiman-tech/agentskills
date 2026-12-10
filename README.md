@@ -1,6 +1,6 @@
 # AI / DS Agent Skills
 
-Biblioteca de 16 skills independientes para ingeniería, datos e IA. Cada carpeta bajo `skills/` es una skill en el formato abierto de [Agent Skills](https://agentskills.io/specification):
+Biblioteca de 17 skills independientes para ingeniería, datos e IA. Cada carpeta bajo `skills/` es una skill en el formato abierto de [Agent Skills](https://agentskills.io/specification):
 
 ```
 skills/<nombre>/
@@ -32,8 +32,9 @@ Algunas skills añaden más archivos en `references/` (por ejemplo `database-eng
 | `research-scientist` | Revisión de literatura, diseño de estudios | Entrenar modelos (`data-scientist`) |
 | `git-engineer` | Git, GitHub, CI/CD seguro | Revisar el contenido del código (`code-reviewer`) |
 | `performance-engineer` | Latencia, throughput, cuellos de botella, SLO | Planes de una consulta SQL (`database-engineer`) |
+| `databricks-ml-analysis` | Auditar y mejorar modelos ML ya desplegados en Databricks (Unity Catalog, MLflow, serving, linaje, costo) | Entrenar desde cero o operar endpoints (skills `databricks-*` de Databricks) |
 
-Catálogo completo: enterprise-architect, ai-agent-engineer, data-scientist, security-auditor, code-reviewer, software-engineer, qa-engineer, data-engineer, llm-evaluator, research-scientist, cloud-architect, frontend-engineer, technical-writer, git-engineer, performance-engineer, database-engineer.
+Catálogo completo: enterprise-architect, ai-agent-engineer, data-scientist, security-auditor, code-reviewer, software-engineer, qa-engineer, data-engineer, llm-evaluator, research-scientist, cloud-architect, frontend-engineer, technical-writer, git-engineer, performance-engineer, database-engineer, databricks-ml-analysis.
 
 ## Cómo se construyen y se mantienen
 
