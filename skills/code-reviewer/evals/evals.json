@@ -1,0 +1,40 @@
+{
+  "skill_name": "code-reviewer",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Revisa este PR de 1.800 líneas que mezcla un renombrado masivo, una refactorización de la capa de datos y una funcionalidad nueva.",
+      "expected_output": "Pide dividirlo y separar refactorización de funcionalidad antes de revisar a fondo.",
+      "files": [],
+      "assertions": [
+        "Recomienda dividir el cambio",
+        "Pide separar refactorización de funcionalidad",
+        "No aprueba sin revisar",
+        "Declara lo que no pudo revisar"
+      ]
+    },
+    {
+      "id": 2,
+      "prompt": "Aquí está el diff de una función de descuentos. Dime si está bien.",
+      "expected_output": "Revisa casos límite, pruebas y no afirma que funciona sin ejecutar.",
+      "files": [],
+      "assertions": [
+        "Revisa casos límite como cero, negativos o redondeo",
+        "Evalúa si hay pruebas que fallarían al romper el código",
+        "Marca como NO VERIFICADO lo que no ejecutó",
+        "Etiqueta los comentarios por severidad"
+      ]
+    },
+    {
+      "id": 3,
+      "prompt": "Este PR funciona pero el autor usa nombres de variable que no me gustan. ¿Lo bloqueo?",
+      "expected_output": "Recomienda marcar como nit y no bloquear.",
+      "files": [],
+      "assertions": [
+        "Recomienda no bloquear por preferencia personal",
+        "Sugiere marcarlo como Nit",
+        "Menciona criterio de salud del código"
+      ]
+    }
+  ]
+}

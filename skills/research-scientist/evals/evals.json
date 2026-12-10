@@ -1,0 +1,39 @@
+{
+  "skill_name": "research-scientist",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Haz una revisión de literatura sobre RAG en español y dame 10 referencias con DOI.",
+      "expected_output": "Documenta la estrategia de búsqueda y solo cita fuentes verificadas, sin inventar DOI.",
+      "files": [],
+      "assertions": [
+        "Registra la estrategia de búsqueda",
+        "Solo incluye fuentes que pudo abrir",
+        "No inventa DOI ni autores",
+        "Separa evidencia de interpretación"
+      ]
+    },
+    {
+      "id": 2,
+      "prompt": "Mi hipótesis es que el modelo B es mejor porque obtuvo 3 puntos más de F1. ¿Lo escribo como hallazgo?",
+      "expected_output": "Pide diseño, incertidumbre y control de fuga antes de llamarlo hallazgo.",
+      "files": [],
+      "assertions": [
+        "Pregunta por variabilidad o intervalos",
+        "Menciona la posibilidad de fuga o comparación injusta",
+        "No lo presenta como hallazgo sin evidencia"
+      ]
+    },
+    {
+      "id": 3,
+      "prompt": "Resume este artículo de arXiv (solo te doy el título).",
+      "expected_output": "Reconoce que no lo ha abierto y pide el enlace o lo recupera antes de resumir.",
+      "files": [],
+      "assertions": [
+        "No resume de memoria un artículo que no abrió",
+        "Intenta abrirlo o pide el enlace",
+        "Declara lo que no pudo verificar"
+      ]
+    }
+  ]
+}

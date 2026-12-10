@@ -1,0 +1,42 @@
+[
+  {
+    "query": "mi servicio tiene picos de latencia p99 cada hora, ¿cómo investigo?",
+    "should_trigger": true
+  },
+  {
+    "query": "qué SLOs y alertas debería definir para mi API",
+    "should_trigger": true
+  },
+  {
+    "query": "la memoria del contenedor crece hasta que lo matan, ayuda",
+    "should_trigger": true
+  },
+  {
+    "query": "cómo mido si el cambio de caché realmente mejoró el rendimiento",
+    "should_trigger": true
+  },
+  {
+    "query": "el pipeline Spark tarda el triple desde el lunes, ¿por dónde empiezo?",
+    "should_trigger": true
+  },
+  {
+    "query": "esta consulta SQL hace un scan completo, ¿qué índice creo?",
+    "should_trigger": false
+  },
+  {
+    "query": "escribe pruebas unitarias para mi servicio",
+    "should_trigger": false
+  },
+  {
+    "query": "diseña la arquitectura de microservicios",
+    "should_trigger": false
+  },
+  {
+    "query": "implementa un endpoint de búsqueda",
+    "should_trigger": false
+  },
+  {
+    "query": "explica qué es la latencia",
+    "should_trigger": false
+  }
+]

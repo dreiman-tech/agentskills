@@ -1,0 +1,42 @@
+[
+  {
+    "query": "agrega un endpoint POST /clientes con validación en mi API",
+    "should_trigger": true
+  },
+  {
+    "query": "corrige este bug de redondeo en el cálculo de comisiones",
+    "should_trigger": true
+  },
+  {
+    "query": "refactoriza esta clase para separar la lógica de la persistencia",
+    "should_trigger": true
+  },
+  {
+    "query": "implementa un cliente HTTP con reintentos para este servicio",
+    "should_trigger": true
+  },
+  {
+    "query": "migra este script a una librería con funciones reutilizables",
+    "should_trigger": true
+  },
+  {
+    "query": "revisa mi PR y dime qué mejorar",
+    "should_trigger": false
+  },
+  {
+    "query": "diseña la estrategia de pruebas de regresión para el sistema",
+    "should_trigger": false
+  },
+  {
+    "query": "haz que el botón sea accesible con teclado",
+    "should_trigger": false
+  },
+  {
+    "query": "diseña la arquitectura de la plataforma de datos",
+    "should_trigger": false
+  },
+  {
+    "query": "optimiza esta consulta SQL lenta",
+    "should_trigger": false
+  }
+]

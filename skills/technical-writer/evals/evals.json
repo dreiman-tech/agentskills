@@ -1,0 +1,39 @@
+{
+  "skill_name": "technical-writer",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Escribe el README de mi repositorio de scripts de ETL. No tengo claro qué incluir.",
+      "expected_output": "Pregunta audiencia, separa inicio rápido, referencia y explicación, y no inventa comandos.",
+      "files": [],
+      "assertions": [
+        "Define audiencia y propósito",
+        "Incluye pasos de instalación o uso verificables",
+        "No inventa comandos ni opciones",
+        "Declara lo que no verificó"
+      ]
+    },
+    {
+      "id": 2,
+      "prompt": "Mejora esta guía: mezcla un tutorial, la referencia de la API y por qué diseñamos así.",
+      "expected_output": "Recomienda separar las formas de documentación.",
+      "files": [],
+      "assertions": [
+        "Identifica la mezcla de formas",
+        "Propone separar en tutorial, guía, referencia y explicación",
+        "Conserva el contenido existente"
+      ]
+    },
+    {
+      "id": 3,
+      "prompt": "Documenta cómo desplegar el servicio, la verdad es que no lo he probado.",
+      "expected_output": "Redacta marcando lo no probado y pide validar antes de publicar.",
+      "files": [],
+      "assertions": [
+        "Marca los pasos como no verificados",
+        "Pide ejecutarlos antes de publicar",
+        "No presenta los pasos como probados"
+      ]
+    }
+  ]
+}

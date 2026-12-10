@@ -1,0 +1,42 @@
+[
+  {
+    "query": "qué pruebas necesito para este módulo de facturación",
+    "should_trigger": true
+  },
+  {
+    "query": "mis tests de integración son lentos y a veces fallan sin motivo",
+    "should_trigger": true
+  },
+  {
+    "query": "tenemos 90% de cobertura pero siguen entrando bugs, ¿por qué?",
+    "should_trigger": true
+  },
+  {
+    "query": "cómo pruebo el contrato entre mi servicio y el de inventario",
+    "should_trigger": true
+  },
+  {
+    "query": "escribe los casos de aceptación para este historial de usuario",
+    "should_trigger": true
+  },
+  {
+    "query": "evalúa la calidad de las respuestas de mi chatbot con un benchmark",
+    "should_trigger": false
+  },
+  {
+    "query": "implementa la función de descuentos",
+    "should_trigger": false
+  },
+  {
+    "query": "mide cuántas peticiones por segundo aguanta mi API",
+    "should_trigger": false
+  },
+  {
+    "query": "revisa este PR",
+    "should_trigger": false
+  },
+  {
+    "query": "audita la seguridad de mi login",
+    "should_trigger": false
+  }
+]

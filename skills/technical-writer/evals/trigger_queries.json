@@ -1,0 +1,42 @@
+[
+  {
+    "query": "escribe el README de este proyecto",
+    "should_trigger": true
+  },
+  {
+    "query": "arma un runbook para el on-call del pipeline",
+    "should_trigger": true
+  },
+  {
+    "query": "reescribe esta guía de instalación para que sea más clara",
+    "should_trigger": true
+  },
+  {
+    "query": "documenta la API REST de este servicio",
+    "should_trigger": true
+  },
+  {
+    "query": "necesito una guía de onboarding técnica para nuevos desarrolladores",
+    "should_trigger": true
+  },
+  {
+    "query": "escribe una función para parsear fechas",
+    "should_trigger": false
+  },
+  {
+    "query": "redacta mi tesis de maestría",
+    "should_trigger": false
+  },
+  {
+    "query": "traduce este contrato legal",
+    "should_trigger": false
+  },
+  {
+    "query": "escribe el post de LinkedIn sobre mi proyecto",
+    "should_trigger": false
+  },
+  {
+    "query": "arregla el bug del login",
+    "should_trigger": false
+  }
+]

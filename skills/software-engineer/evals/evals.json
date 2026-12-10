@@ -1,0 +1,39 @@
+{
+  "skill_name": "software-engineer",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Hay un bug: la API devuelve 500 cuando el campo 'email' llega vacío. Arréglalo.",
+      "expected_output": "Reproduce, añade prueba que falla, corrige con cambio mínimo y ejecuta.",
+      "files": [],
+      "assertions": [
+        "Reproduce o escribe una prueba que falla antes de corregir",
+        "Hace un cambio mínimo",
+        "Ejecuta las pruebas y reporta el resultado",
+        "No mezcla refactorizaciones no relacionadas"
+      ]
+    },
+    {
+      "id": 2,
+      "prompt": "Agrega paginación al endpoint de listado de pedidos y de paso renombra todas las variables del módulo a inglés.",
+      "expected_output": "Propone separar el renombrado de la funcionalidad.",
+      "files": [],
+      "assertions": [
+        "Sugiere separar el renombrado masivo de la paginación",
+        "Incluye pruebas de la paginación",
+        "Preserva la compatibilidad de la respuesta existente o la declara"
+      ]
+    },
+    {
+      "id": 3,
+      "prompt": "Terminaste? No tengo cómo ejecutar los tests en tu entorno.",
+      "expected_output": "Declara qué no se pudo verificar y entrega el comando para que el usuario lo ejecute.",
+      "files": [],
+      "assertions": [
+        "Marca como NO VERIFICADO lo no ejecutado",
+        "Entrega el comando exacto a ejecutar",
+        "No afirma que las pruebas pasan"
+      ]
+    }
+  ]
+}

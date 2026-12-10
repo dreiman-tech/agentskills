@@ -1,0 +1,42 @@
+[
+  {
+    "query": "necesito un agente de LangGraph que consulte nuestra base y envíe correos, ¿cómo lo estructuro?",
+    "should_trigger": true
+  },
+  {
+    "query": "revisa este servidor MCP que expuse a mi equipo, creo que los permisos son muy amplios",
+    "should_trigger": true
+  },
+  {
+    "query": "mi RAG responde cosas que no están en los documentos, ¿qué guardrails pongo?",
+    "should_trigger": true
+  },
+  {
+    "query": "cómo evito que un PDF malicioso le dé órdenes a mi agente",
+    "should_trigger": true
+  },
+  {
+    "query": "workflow o agente para clasificar y enrutar solicitudes de clientes",
+    "should_trigger": true
+  },
+  {
+    "query": "compara GPT y Claude en mi dataset de preguntas con métricas de RAG",
+    "should_trigger": false
+  },
+  {
+    "query": "audita mi API REST contra el OWASP Top 10 web",
+    "should_trigger": false
+  },
+  {
+    "query": "escribe un resumen de qué es un LLM para mi jefe",
+    "should_trigger": false
+  },
+  {
+    "query": "optimiza esta consulta SQL que da timeout",
+    "should_trigger": false
+  },
+  {
+    "query": "crea un chatbot de preguntas frecuentes con una sola llamada al modelo y sin herramientas",
+    "should_trigger": false
+  }
+]

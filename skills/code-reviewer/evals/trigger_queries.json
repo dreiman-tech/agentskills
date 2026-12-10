@@ -1,0 +1,42 @@
+[
+  {
+    "query": "revisa este pull request antes de que lo mergee",
+    "should_trigger": true
+  },
+  {
+    "query": "mira este diff y dime si hay riesgo de regresión",
+    "should_trigger": true
+  },
+  {
+    "query": "dame feedback de código sobre esta clase, siento que es demasiado compleja",
+    "should_trigger": true
+  },
+  {
+    "query": "¿este cambio tiene pruebas suficientes?",
+    "should_trigger": true
+  },
+  {
+    "query": "haz code review de mi refactor del módulo de pagos",
+    "should_trigger": true
+  },
+  {
+    "query": "implementa la función que calcula el IVA",
+    "should_trigger": false
+  },
+  {
+    "query": "hay una vulnerabilidad en mi login? haz un pentest",
+    "should_trigger": false
+  },
+  {
+    "query": "escribe el mensaje de commit para estos cambios",
+    "should_trigger": false
+  },
+  {
+    "query": "configura el pipeline de CI",
+    "should_trigger": false
+  },
+  {
+    "query": "explica cómo funciona git rebase",
+    "should_trigger": false
+  }
+]

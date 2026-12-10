@@ -1,0 +1,40 @@
+{
+  "skill_name": "frontend-engineer",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Haz un menú desplegable con divs y que se abra al pasar el ratón.",
+      "expected_output": "Propone elementos nativos o patrón APG, soporte de teclado y no depender de hover.",
+      "files": [],
+      "assertions": [
+        "Propone elementos semánticos o un patrón documentado de la guía ARIA",
+        "Asegura operación con teclado",
+        "No depende solo de hover",
+        "Incluye foco visible o gestión de foco"
+      ]
+    },
+    {
+      "id": 2,
+      "prompt": "Revisa este formulario de registro: valida el correo en JavaScript y muestra errores en rojo.",
+      "expected_output": "Revisa asociación de errores, color no como único indicador y validación en servidor.",
+      "files": [],
+      "assertions": [
+        "Pide validación también en el servidor",
+        "Señala que el color no puede ser el único indicador",
+        "Asocia el mensaje de error al campo",
+        "Revisa etiquetas y nombres accesibles"
+      ]
+    },
+    {
+      "id": 3,
+      "prompt": "¿Mi sitio cumple WCAG? Pasó el escáner automático sin errores.",
+      "expected_output": "Aclara que lo automático no basta y propone pruebas manuales.",
+      "files": [],
+      "assertions": [
+        "Dice que un escáner automático no demuestra cumplimiento",
+        "Propone pruebas con teclado y lector de pantalla",
+        "No afirma cumplimiento"
+      ]
+    }
+  ]
+}
